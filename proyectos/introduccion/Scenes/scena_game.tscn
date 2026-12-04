@@ -525,7 +525,6 @@ shape = SubResource("WorldBoundaryShape2D_3af3k")
 [node name="Plataformas" type="Node2D" parent="." unique_id=1200169599]
 
 [node name="PlatformYellow" parent="Plataformas" unique_id=850440190 instance=ExtResource("5_5jla7")]
-visible = false
 position = Vector2(945, 162)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Plataformas/PlatformYellow" unique_id=444008704]
